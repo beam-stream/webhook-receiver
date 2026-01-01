@@ -1,0 +1,8 @@
+{
+  "name": "beam-stream/webhook-receiver",
+  "description": "A BEAM webhook receiver for the PHP built-in web server.",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.3"
+  }
+}

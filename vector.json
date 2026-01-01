@@ -1,0 +1,11 @@
+{
+  "secret": "beam_whsec_AAECAwQFBgcICQoLDA0ODxAREhMUFRYX",
+  "id": "evt_test_7302118834601",
+  "timestamp": 1791224401,
+  "body": "{\"id\":\"evt_test_7302118834601\",\"object\":\"event\",\"type\":\"stream.started\",\"created_at\":1791224401,\"livemode\":false,\"channel_id\":\"chan_48201771\",\"key\":\"chan_48201771\",\"sequence\":1,\"data\":{\"object\":{\"id\":\"strm_7302118834455\",\"object\":\"channel_stream\",\"created_at\":1791223202,\"channel_id\":\"chan_48201771\",\"status\":\"live\",\"orientation\":\"horizontal\",\"title\":\"Any% practice\",\"category\":\"platformer\",\"game_id\":26226,\"source_language\":\"en\",\"age_rating\":\"everyone\",\"access\":\"public\",\"listing\":\"listed\",\"started_at\":1791223202,\"ended_at\":null,\"recording_status\":null}}}",
+  "signature": "v1,oMniRbVXzqW0JGXQWZE+3N57udfFE8GWg46v64xX80E=",
+  "rotation": {
+    "staleSecret": "beam_whsec_GBkaGxwdHh8gISIjJCUmJygpKissLS4v",
+    "header": "v1,cXTutJhEnvKRmf7O/E/35qzB1FM551KfBRwo70eXXtE= v1,oMniRbVXzqW0JGXQWZE+3N57udfFE8GWg46v64xX80E="
+  }
+}
